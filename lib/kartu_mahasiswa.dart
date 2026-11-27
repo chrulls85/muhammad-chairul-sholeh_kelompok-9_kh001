@@ -39,7 +39,7 @@ class KartuMahasiswa extends StatelessWidget {
               Icon(Icons.badge_outlined, color: Colors.blueAccent, size: 28),
               SizedBox(width: 10),
               Text(
-                'KARTU MAHASISWA',
+                'KARTU MAHASISWA UEU',
                 style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
